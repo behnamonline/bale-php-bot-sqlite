@@ -1,0 +1,7 @@
+<Files "bot.sqlite">
+    Require all denied
+</Files>
+
+<FilesMatch "\.(sqlite|db|sqlite3)$">
+    Require all denied
+</FilesMatch>
